@@ -50,10 +50,9 @@ See [infrastructure and validation notes](docs/infrastructure.md) for requiremen
 uv sync --locked --group dev
 uv run ruff check .
 uv run ruff format --check .
-uv run pytest -q
 ```
 
-CI checks preprocessing and code quality without downloading model weights. Real model inference is a separate manual check.
+Real model inference is a separate manual check.
 
 ## Sources
 

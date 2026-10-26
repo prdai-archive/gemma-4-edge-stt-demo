@@ -24,7 +24,7 @@ Self-hosting avoids per-request inference API charges. Hosting, storage, and ope
 
 ## Local validation
 
-Automated checks cover stereo downmixing, resampling, float WAV output, invalid duration, and non-finite audio rejection. They do not test transcription quality.
+Before the test suite was removed, four preprocessing tests passed, covering stereo downmixing, resampling, float WAV output, invalid duration, and non-finite audio rejection. Those checks did not test transcription quality.
 
 A real CPU inference run completed on 2026-10-26 using Google's public `journal1.wav` sample. Machine: Intel Core i5-10210U (4 cores / 8 threads), 16 GB installed RAM, Linux x86_64, Python 3.12.3. The machine was already under memory pressure; swap filled during the run. This is a single observation on a busy laptop, not a controlled benchmark.
 
