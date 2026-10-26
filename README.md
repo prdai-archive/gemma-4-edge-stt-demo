@@ -61,3 +61,7 @@ Real model inference is a separate manual check.
 - [LiteRT-LM Python API](https://developers.google.com/edge/litert-lm/python)
 - [Mobile artifact and quantization details](https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm)
 - [Gemma 4 E2B model card and Apache 2.0 license](https://huggingface.co/google/gemma-4-E2B-it)
+
+## CPU model comparison
+
+See [the benchmark instructions](benchmark/README.md) for a public PriMock57 speech subset, CPU runners for Parakeet, Whisper, Moonshine, and Gemma E2B/E4B, and separate accuracy, timing, and memory measurements. Benchmark dependencies are optional.

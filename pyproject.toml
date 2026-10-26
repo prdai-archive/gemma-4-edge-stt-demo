@@ -12,6 +12,14 @@ dependencies = [
 ]
 
 [dependency-groups]
+benchmark = [
+    "faster-whisper>=1.2.1",
+    "jiwer>=4.0.0",
+    "num2words>=0.5.14",
+    "praatio>=6.2.2",
+    "psutil>=7.2.2",
+    "sherpa-onnx>=2.0.0",
+]
 dev = [
  "ruff==0.17.2",
 ]
