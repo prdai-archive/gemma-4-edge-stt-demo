@@ -1,0 +1,12 @@
+{
+  "transcript": "I woke up at 8:00 today feeling really fresh the morning light was beautiful and I enjoyed a nice cup of coffee",
+  "model": "gemma-4-E2B-it.litertlm",
+  "runtime": "litert-lm-api 0.18.1",
+  "backend": "cpu",
+  "threads": 4,
+  "audio_seconds": 10.069,
+  "model_load_seconds": 15.277,
+  "inference_seconds": 19.3,
+  "real_time_factor": 1.917,
+  "peak_process_rss_mib": 1511.4
+}

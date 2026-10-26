@@ -1,0 +1,28 @@
+[project]
+name = "gemma-4-edge-stt-demo"
+version = "0.1.0"
+description = "Recorded-audio transcription with the Gemma 4 E2B mobile model"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "huggingface-hub==2.3.0",
+  "litert-lm-api==0.18.1",
+  "numpy==2.5.4",
+  "scipy==1.18.1",
+  "soundfile==0.14.0",
+]
+
+[dependency-groups]
+benchmark = [
+    "faster-whisper>=1.2.1",
+    "jiwer>=4.0.0",
+    "num2words>=0.5.14",
+    "praatio>=6.2.2",
+    "psutil>=7.2.2",
+    "sherpa-onnx>=2.0.0",
+]
+dev = [
+ "ruff==0.17.2",
+]
+
+[tool.ruff]
+line-length = 100

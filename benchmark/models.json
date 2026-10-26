@@ -1,0 +1,62 @@
+{
+  "parakeet-110m": {
+    "runtime": "sherpa-onnx",
+    "directory": "sherpa-onnx-nemo-parakeet_tdt_transducer_110m-en-36000-int8",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemo-parakeet_tdt_transducer_110m-en-36000-int8.tar.bz2",
+    "sha256": "f628312e9fdf8686374cb01a69425c41732529d540860311f16f37cbc32cfe9b",
+    "checksum_source": "upstream release digest"
+  },
+  "parakeet-0.6b-v2": {
+    "runtime": "sherpa-onnx",
+    "directory": "sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8.tar.bz2",
+    "sha256": "157c157bc51155e03e37d2466522a3a737dd9c72bb25f36eb18912964161e1ad",
+    "checksum_source": "upstream release digest"
+  },
+  "whisper-tiny.en": {
+    "runtime": "faster-whisper",
+    "directory": "faster-whisper-tiny.en",
+    "repository": "Systran/faster-whisper-tiny.en",
+    "revision": "0d3d19a32d3338f10357c0889762bd8d64bbdeba",
+    "model_bin_sha256": "1a5afae06a4db91c975c9a9d78be5cc110ee4ea022ad57d55492e4550e936b2a"
+  },
+  "whisper-base.en": {
+    "runtime": "faster-whisper",
+    "directory": "faster-whisper-base.en",
+    "repository": "Systran/faster-whisper-base.en",
+    "revision": "3d3d5dee26484f91867d81cb899cfcf72b96be6c",
+    "model_bin_sha256": "2a166925539a16005f14ff328359f9b9adb9dc4fb631bb3b227526862e93e2ef"
+  },
+  "whisper-small.en": {
+    "runtime": "faster-whisper",
+    "directory": "faster-whisper-small.en",
+    "repository": "Systran/faster-whisper-small.en",
+    "revision": "d1d751a5f8271d482d14ca55d9e2deeebbae577f",
+    "model_bin_sha256": "62b2a45b05ee59acb4a5341b33ee35e041395d378d418a18acfe4c9e768ee37a"
+  },
+  "moonshine-v2-tiny": {
+    "runtime": "sherpa-onnx",
+    "directory": "sherpa-onnx-moonshine-tiny-en-quantized-2026-02-27",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-moonshine-tiny-en-quantized-2026-02-27.tar.bz2",
+    "sha256": "9ec31b342d8fa3240c3b81b8f82e1cf7e3ac467c93ca5a999b741d5887164f8d",
+    "checksum_source": "upstream release digest"
+  },
+  "gemma-e2b": {
+    "runtime": "litert-lm",
+    "filename": "gemma-4-E2B-it.litertlm",
+    "repository": "litert-community/gemma-4-E2B-it-litert-lm",
+    "revision": "1caa527c1e88b55f046fcd8d2b4265606680663d",
+    "url": "https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm/resolve/1caa527c1e88b55f046fcd8d2b4265606680663d/gemma-4-E2B-it.litertlm",
+    "sha256": "181938105e0eefd105961417e8da75903eacda102c4fce9ce90f50b97139a63c",
+    "checksum_source": "upstream LFS digest"
+  },
+  "gemma-e4b": {
+    "runtime": "litert-lm",
+    "filename": "gemma-4-E4B-it.litertlm",
+    "repository": "litert-community/gemma-4-E4B-it-litert-lm",
+    "revision": "e6a3892a8c22cf87ff99583996149cf3cb32452b",
+    "url": "https://huggingface.co/litert-community/gemma-4-E4B-it-litert-lm/resolve/e6a3892a8c22cf87ff99583996149cf3cb32452b/gemma-4-E4B-it.litertlm",
+    "sha256": "0b2a8980ce155fd97673d8e820b4d29d9c7d99b8fa6806f425d969b145bd52e0",
+    "checksum_source": "upstream LFS digest"
+  }
+}

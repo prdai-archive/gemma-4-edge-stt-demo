@@ -4,6 +4,6 @@ __pycache__/
 .ruff_cache/
 models/
 recordings/
-results/
+/results/
 *.egg-info/
 .env

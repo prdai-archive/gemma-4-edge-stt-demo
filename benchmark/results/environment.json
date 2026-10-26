@@ -1,0 +1,14 @@
+{
+  "dataset_name": "primock57-24-utterances-v1",
+  "dataset_sha256": "137c2c9a159f298294d7e1bd0e5b5f35b27cd8a20a7b02b7655b420916759603",
+  "started_utc": "2026-10-26T08:38:33.985441+00:00",
+  "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "logical_cpus": 8,
+  "physical_cpus": 4,
+  "threads": 4,
+  "ram_mib": 15491.39453125,
+  "memory_available_mib": 3785.578125,
+  "swap_used_mib": 3747.6171875,
+  "cpu_model": "Intel(R) Core(TM) i5-10210U CPU @ 1.60GHz"
+}
